@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="140" viewBox="0 0 840 140" role="img" aria-labelledby="title desc">
+  <title id="title">Look closer</title>
+  <desc id="desc">An orange pixel cat blinks and gently moves its tail while a teal scanning line crosses its frame.</desc>
+  <defs>
+    <clipPath id="frame"><rect x="29" y="22" width="145" height="96" rx="8"/></clipPath>
+    <linearGradient id="scan" x1="0" x2="1">
+      <stop stop-color="#318f88" stop-opacity="0"/>
+      <stop offset="1" stop-color="#318f88" stop-opacity=".16"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="838" height="138" rx="18" fill="#fff8eb" stroke="#e9dfcd" stroke-width="2"/>
+  <rect x="29" y="22" width="145" height="96" rx="8" fill="#f5ecdc"/>
+  <path d="M48 106h107M48 92h107M48 78h107M48 64h107M62 40v67M90 40v67M118 40v67M146 40v67" fill="none" stroke="#318f88" stroke-opacity=".09"/>
+  <g fill="#ee8a50">
+    <path d="M112 91h13V78h8V57h8v27h-7v14h-22z">
+      <animateTransform attributeName="transform" type="rotate" values="0 114 93;-5 114 93;0 114 93;3 114 93;0 114 93" dur="5.6s" repeatCount="indefinite"/>
+    </path>
+    <path d="M73 75h43v28h-9v7h-9V96H87v14H76v-7h-9V84h6z"/>
+    <path d="M62 45h9V34h9v8h28v-8h9v11h7v34h-8v7H71v-7h-9z"/>
+  </g>
+  <path d="M71 45v-6h5v9h-5M112 45v-6h-5v9h5" fill="#ffc7ac"/>
+  <path d="M76 76h34v5H76zM82 81h23v6H82z" fill="#fff0d7"/>
+  <g fill="#293a39">
+    <rect x="76" y="57" width="6" height="7" rx="1">
+      <animate attributeName="height" values="7;7;1;7;7" keyTimes="0;.42;.445;.47;1" dur="6.8s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="57;57;60;57;57" keyTimes="0;.42;.445;.47;1" dur="6.8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="104" y="57" width="6" height="7" rx="1">
+      <animate attributeName="height" values="7;7;1;7;7" keyTimes="0;.42;.445;.47;1" dur="6.8s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="57;57;60;57;57" keyTimes="0;.42;.445;.47;1" dur="6.8s" repeatCount="indefinite"/>
+    </rect>
+    <path d="M90 67h6v4h-6zM92 71h2v5h-2z"/>
+  </g>
+  <path d="M67 65h-9M67 70H56M117 65h9M117 70h11" fill="none" stroke="#bd653f" stroke-width="2"/>
+  <g clip-path="url(#frame)">
+    <g>
+      <rect x="15" y="22" width="22" height="96" fill="url(#scan)"/>
+      <rect x="36" y="22" width="2" height="96" fill="#318f88" opacity=".65"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;129 0;0 0" dur="8.4s" repeatCount="indefinite"/>
+    </g>
+  </g>
+  <path d="M29 40V22h18M156 22h18v18M174 100v18h-18M47 118H29v-18" fill="none" stroke="#318f88" stroke-width="3" stroke-linecap="square"/>
+  <path d="M197 30v80" fill="none" stroke="#e9dfcd"/>
+  <text x="224" y="60" fill="#293a39" font-family="ui-monospace, 'Courier New', monospace" font-size="26" font-weight="700" letter-spacing="3">LOOK CLOSER</text>
+  <text x="225" y="89" fill="#5b716b" font-family="ui-monospace, 'Courier New', monospace" font-size="13" letter-spacing="1.5">COMPUTER VISION / CURIOUS BY NATURE</text>
+  <g transform="translate(753 48)" fill="none" stroke="#e9814d" stroke-width="3">
+    <path d="M0 10V0h10M27 0h10v10M37 27v10H27M10 37H0V27"/>
+    <circle cx="18.5" cy="18.5" r="5" stroke="#318f88" stroke-width="2"/>
+  </g>
+</svg>
